@@ -1,0 +1,12 @@
+# MUN Sentinel — Requirements
+# Install with: pip install -r requirements.txt
+
+streamlit>=1.32.0
+transformers>=4.38.0
+torch>=2.2.0
+vaderSentiment>=3.3.2
+plotly>=5.20.0
+requests>=2.31.0
+
+# Optional but recommended for faster model inference
+# accelerate>=0.27.0
